@@ -7,3 +7,10 @@ __pycache__/
 *.pyd
 *.swp
 *.swo
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+.terorm.lock.hcl
+*.tfvars
+*.env.example
+*.env
